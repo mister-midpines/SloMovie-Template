@@ -81,15 +81,19 @@ for j in *.png
 done
 wait
 
-mkdir gray_frames
-cp *.png gray_frames
-wait
 
 #-----------------------------
-# Pause here to manually check the brigthness and contrast in the images
-# created by the previous command. Experiment with the command below to
-# find parameters that return something nice.
+# Pause here to manually check the brightness and contrast in the images
+# created by the previous command.  If the brightness and contrast
+# aren't what you want, experiment with the command below to
+# find parameters that return something nice. The parameter to change
+# is the one that looks like 15x35. ImageMagick reads it as
+# brightnessxcontrast, with x separating the two settings. Each setting
+# ranges from −100 to +100, and 0 leaves it unchanged. So 0x35 increases
+# only contrast, while 15x0 increases only brightness. 15x35 means
+# increase brightness by 15 and increase contrast by 35.
 # _____________________________
+
 
 # Change brightness and contrast
 for j in *.png
