@@ -50,6 +50,7 @@ do
 done
 wait
 
+mkdir orig_frames
 cp *.png orig_frames
 wait
 
@@ -68,6 +69,7 @@ for j in *.png
 	magick convert -resize x480 "$j" "$j"
 done
 
+mkdir cropped_frames
 cp *.png cropped_frames
 wait
 
@@ -79,6 +81,7 @@ for j in *.png
 done
 wait
 
+mkdir gray_frames
 cp *.png gray_frames
 wait
 
@@ -96,6 +99,7 @@ for j in *.png
 done
 wait
 
+mkdir contrast_frames
 cp *.png contrast_frames
 wait
 
