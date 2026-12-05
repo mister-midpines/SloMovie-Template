@@ -91,7 +91,8 @@ wait
 # brightnessxcontrast, with x separating the two settings. Each setting
 # ranges from −100 to +100, and 0 leaves it unchanged. So 0x35 increases
 # only contrast, while 15x0 increases only brightness. 15x35 means
-# increase brightness by 15 and increase contrast by 35.
+# increase brightness by 15 and increase contrast by 35. Negative numbers
+# mean decrease the brightness/contrast.
 # _____________________________
 
 
