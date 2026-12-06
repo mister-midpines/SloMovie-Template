@@ -109,6 +109,7 @@ for j in *.png
 	echo "$j"
 	magick convert -resize x480 "$j" "$j"
 done
+wait
 
 mkdir scaled_cropped_frames
 cp *.png scaled_cropped_frames
