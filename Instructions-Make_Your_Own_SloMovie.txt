@@ -128,13 +128,17 @@ mkdir grayscale_frames
 cp *.png grayscale_frames
 wait
 
+# Move the files into a directory for upload to github
+mkdir for_github/frames
+mv *.png for_github/frames
+
 # Make an image list, adding frames/ to the start of each line
+# Move it into the directory for upload to github
 ls -1 *.png > image_list.txt
 sed -i -e "s|^|frames/|" image_list.txt
 mv image_list.txt for_github
 
-mkdir for_github/frames
-mv *.png for_github/frames
+
 
 #
 ######################################################
