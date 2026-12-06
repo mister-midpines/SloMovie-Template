@@ -54,6 +54,41 @@ mkdir orig_frames
 cp *.png orig_frames
 wait
 
+#-----------------------------
+# Pause here to manually check the brightness and contrast in the images
+# created by the previous command.  If the brightness and contrast
+# aren't what you want, experiment with the command below.  to
+# find parameters that return something nice. The parameter to change
+# is the one that looks like 15x35. ImageMagick reads it as
+# brightnessxcontrast, with x separating the two settings. Each setting
+# ranges from −100 to +100, and 0 leaves it unchanged. So 0x35 increases
+# only contrast, while 15x0 increases only brightness. 15x35 means
+# increase brightness by 15 and increase contrast by 35. Negative numbers
+# mean decrease the brightness/contrast.
+# _____________________________
+
+# To test different contrasts, identify an informative frame by previewing
+# the original images. Then use this command.
+
+# magick convert -brightness-contrast 15x35 "<test_image>.png" "<test_image_out>.png"
+# For example, try magick convert -brightness-contrast 15x35 "seq-0981.png" "seq-0981_test.png"
+# If seq-09981.png does not have a desired brightness and contrast, adjust the parameters and rerun.
+#
+# For 2001: A Space Odyssey I used 7x0
+
+# Change brightness and contrast
+for j in *.png
+    do
+	echo "$j"
+	magick convert -brightness-contrast 7x0 "$j" "$j"
+done
+wait
+
+mkdir contrast_frames
+cp *.png contrast_frames
+wait
+
+
 # Crop so the image size is correct for the TRMNL,
 # which is 800/480.
 for j in *.png
@@ -81,31 +116,8 @@ for j in *.png
 done
 wait
 
-
-#-----------------------------
-# Pause here to manually check the brightness and contrast in the images
-# created by the previous command.  If the brightness and contrast
-# aren't what you want, experiment with the command below to
-# find parameters that return something nice. The parameter to change
-# is the one that looks like 15x35. ImageMagick reads it as
-# brightnessxcontrast, with x separating the two settings. Each setting
-# ranges from −100 to +100, and 0 leaves it unchanged. So 0x35 increases
-# only contrast, while 15x0 increases only brightness. 15x35 means
-# increase brightness by 15 and increase contrast by 35. Negative numbers
-# mean decrease the brightness/contrast.
-# _____________________________
-
-
-# Change brightness and contrast
-for j in *.png
-    do
-	echo "$j"
-	magick convert -brightness-contrast 15x35 "$j" "$j"
-done
-wait
-
-mkdir contrast_frames
-cp *.png contrast_frames
+mkdir grayscale_frames
+cp *.png grayscale_frames
 wait
 
 # Make an image list, adding frames/ to the start of each line
