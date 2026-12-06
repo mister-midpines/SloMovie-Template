@@ -74,7 +74,8 @@ wait
 # _____________________________
 
 # To test different contrasts, identify an informative frame by previewing
-# the original images. Then use this command.
+# the original images. I recommend doing this with frames scattered
+# throughout the movie, to decide what will be best overall. Use this command:
 
 # magick convert -brightness-contrast 15x35 "<test_image>.png" "<test_image_out>.png"
 # For example, try magick convert -brightness-contrast 15x35 "seq-0981.png" "seq-0981_test.png"
