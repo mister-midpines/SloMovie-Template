@@ -7,6 +7,12 @@
 # and repeat. So the movie shows at about 2 seconds an hour. That will make a typical 
 # movie take about 5 months to show. Or something like that.
 
+# You can estimate the number of days it will take to show as:
+# ((# minutes in movie * 60) / 2)/24
+
+# For example, Star Wars is 2h1m in length, or 121 minutes
+# ((121 * 60)/2)/24 = 151.25 days = ~5 months
+
 # To get started:
 # - Get your preferred movie, in *.mp4 format
 # - Clone the SloMovie_Template into your own SloMovie repository, named for the movie.
