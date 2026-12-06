@@ -69,8 +69,8 @@ for j in *.png
 	magick convert -resize x480 "$j" "$j"
 done
 
-mkdir cropped_frames
-cp *.png cropped_frames
+mkdir scaled_cropped_frames
+cp *.png scaled_cropped_frames
 wait
 
 # Convert to grayscale
