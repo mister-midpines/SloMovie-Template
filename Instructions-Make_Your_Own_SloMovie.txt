@@ -8,7 +8,7 @@
 # movie take about 5 months to show. Or something like that.
 
 # You can estimate the number of days it will take to show as:
-# ((# minutes in movie * 60) / 2)/24
+# ((# minutes in movie * 60 seconds/minute) / 2 movie seconds per hour)/24 hours/day
 
 # For example, Star Wars is 2h1m in length, or 121 minutes
 # ((121 * 60)/2)/24 = 151.25 days = ~5 months
