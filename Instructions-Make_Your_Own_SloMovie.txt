@@ -80,13 +80,13 @@ wait
 # For example, try magick convert -brightness-contrast 15x35 "seq-0981.png" "seq-0981_test.png"
 # If seq-09981.png doesn't have the desired brightness and contrast, adjust the parameters and rerun.
 #
-# For 2001: A Space Odyssey I used 7x0
+# For 2001: A Space Odyssey I used 20x5
 
 # Change brightness and contrast
 for j in *.png
     do
 	echo "$j"
-	magick convert -brightness-contrast 7x0 "$j" "$j"
+	magick convert -brightness-contrast 20x5 "$j" "$j"
 done
 wait
 
