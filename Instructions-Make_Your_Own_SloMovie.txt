@@ -90,8 +90,8 @@ for j in *.png
 done
 wait
 
-mkdir contrast_frames
-cp *.png contrast_frames
+mkdir 20x5_contrast_frames
+cp *.png 20x5_contrast_frames
 wait
 
 
