@@ -75,11 +75,10 @@ wait
 
 # To test different contrasts, identify an informative frame by previewing
 # the original images. I recommend doing this with frames scattered
-# throughout the movie, to decide what will be best overall. Use this command:
-
+# throughout the movie, to decide what will be best overall. I recommend using this command:
 # magick convert -brightness-contrast 15x35 "<test_image>.png" "<test_image_out>.png"
 # For example, try magick convert -brightness-contrast 15x35 "seq-0981.png" "seq-0981_test.png"
-# If seq-09981.png does not have a desired brightness and contrast, adjust the parameters and rerun.
+# If seq-09981.png doesn't have the desired brightness and contrast, adjust the parameters and rerun.
 #
 # For 2001: A Space Odyssey I used 7x0
 
@@ -128,9 +127,8 @@ mkdir grayscale_frames
 cp *.png grayscale_frames
 wait
 
-# Move the files into a directory for upload to github
-mkdir for_github/frames
-mv *.png for_github/frames
+# Make a directory to hold files to be uploaded to github
+mkdir for_github
 
 # Make an image list, adding frames/ to the start of each line
 # Move it into the directory for upload to github
@@ -138,7 +136,10 @@ ls -1 *.png > image_list.txt
 sed -i -e "s|^|frames/|" image_list.txt
 mv image_list.txt for_github
 
-
+# Make a directory for the frames to be uploaded, and move them
+# into it
+mkdir for_github/frames
+mv *.png for_github/frames
 
 #
 ######################################################
