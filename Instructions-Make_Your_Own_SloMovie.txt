@@ -35,9 +35,6 @@
 # modify the frames to a format that will look good on a TRMNL, and get them
 # uploaded to the website you created above.
 
-# Make directories to hold the intermediate edited images
-mkdir orig_frames gray_frames contrast_frames cropped_frames for_github
-
 # Strip frames out of the mp4 movie with the name above (-r is the number of seconds
 # between extracted frames. I like 1 second, but make it whatever you want.)
 ffmpeg -i <your_movie's_name>.mp4 -r 1 %04d.png
@@ -86,12 +83,12 @@ wait
 for j in *.png
     do
 	echo "$j"
-	magick convert -brightness-contrast 20x5 "$j" "$j"
+	magick convert -brightness-contrast 10x5 "$j" "$j"
 done
 wait
 
-mkdir 20x5_contrast_frames
-cp *.png 20x5_contrast_frames
+mkdir 10x5_contrast_frames
+cp *.png 10x5_contrast_frames
 wait
 
 
